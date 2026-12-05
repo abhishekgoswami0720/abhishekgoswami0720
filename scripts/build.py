@@ -276,6 +276,13 @@ def icon(kind, x, y, col, t):
             f'<path d="M{cx + 3.5},{cy + 3.5} l7,7" stroke="{col}" stroke-width="2.6" stroke-linecap="round"/>'
             f'<path class="tick" d="M{cx - 7.5},{cy - 3} h9" stroke="{col}" stroke-width="2.2" stroke-linecap="round" pathLength="1"/>'
         )
+    if kind == "scale":
+        return (
+            f'<path d="M{cx},{cy - 12} v22 M{cx - 7},{cy + 10} h14" stroke="{col}" stroke-width="2" stroke-linecap="round"/>'
+            f'<g class="tilt" style="transform-origin:{cx}px {cy - 8}px">'
+            f'<path d="M{cx - 11},{cy - 8} h22" stroke="{col}" stroke-width="2" stroke-linecap="round"/>'
+            f'<path d="M{cx - 11},{cy - 8} l-4,8 h8 z M{cx + 11},{cy - 8} l-4,8 h8 z" fill="{col}" fill-opacity=".85"/></g>'
+        )
     # spark (default)
     return (
         f'<path class="spin" style="transform-origin:{cx}px {cy}px" d="M{cx},{cy - 12} L{cx + 3},{cy - 3} L{cx + 12},{cy} '
@@ -317,6 +324,7 @@ def project_card(p, t):
         "@keyframes bar{from{transform:scaleY(0)}to{transform:scaleY(1)}}"
         ".bar{transform-box:fill-box;transform-origin:bottom;animation:bar .8s cubic-bezier(.2,.7,.2,1) both}"
         "@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}"
+        "@keyframes tilt{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}.tilt{animation:tilt 3.2s ease-in-out infinite}"
         ".ping{animation:ping 1.8s ease-out infinite}"
     )
     body = (

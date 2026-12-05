@@ -90,13 +90,13 @@ icon        = "orbit"
 accent      = "teal"
 
 [[projects]]
-name        = "NEXUS Countdown"
-repo        = "abhishekgoswami0720/NEXUS-Countdown"
-badge       = "3D · motion"
-description = "A cinematic countdown experience rendered in real-time 3D, with choreographed camera and UI motion."
-stack       = ["React", "TypeScript", "Three.js", "GSAP"]
-icon        = "spark"
-accent      = "coral"
+name        = "FairView"
+repo        = "abhishekgoswami0720/FairView-An-AI-Powered-Bias-detector"
+badge       = "AIML mini project · solo"
+description = "Clients rate the same work the manager rates. When one manager keeps rating someone far below what clients see, HR gets a Gap Card with every rating behind it."
+stack       = ["React", "Express", "PostgreSQL", "FastAPI"]
+icon        = "scale"
+accent      = "teal"
 
 [[projects]]
 name        = "Travel SIM Dashboard"
@@ -107,16 +107,6 @@ description = "Sales analytics for Travel SIM orders: order trends, KPI cards an
 stack       = ["Supabase", "PostgreSQL", "Chart.js"]
 icon        = "chart"
 accent      = "amber"
-
-# Uncomment once the code is pushed — the repo is empty right now.
-# [[projects]]
-# name        = "FairView"
-# repo        = "abhishekgoswami0720/FairView-An-AI-Powered-Bias-detector"
-# badge       = "AIML mini project · solo"
-# description = "Flags bias in employee performance reviews with an ML engine, with separate client, manager and employee views."
-# stack       = ["React", "Node", "MongoDB", "Python ML"]
-# icon        = "spark"
-# accent      = "teal"
 
 # ── Let's Cook feature card ──────────────────────────────────────────────────
 [letscook]
